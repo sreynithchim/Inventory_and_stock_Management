@@ -1,0 +1,4 @@
+transaction_id,product_id,quantity,unit_price,total,date,party
+SA001,P001,15,6.5,97.5,2026-12-22 18:47,Dara
+SA002,P002,5,9.0,45.0,2026-12-22 18:47,Sokha
+SA003,P005,10,1.8,18.0,2026-12-22 18:47,Walk-in

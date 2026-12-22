@@ -1,0 +1,7 @@
+product_id,name,category,quantity,price,stock_value,status
+P001,USB Flash Drive 32GB,Electronics,47,6.5,305.5,OK
+P002,Wireless Mouse,Electronics,20,9.0,180.0,OK
+P003,Notebook A5,Stationery,170,1.2,204.0,OK
+P004,Ballpoint Pen (blue),Stationery,4,0.3,1.2,LOW
+P005,Fresh Milk 1L,Food,20,1.8,36.0,OK
+P006,Instant Noodles,Food,200,0.4,80.0,OK
